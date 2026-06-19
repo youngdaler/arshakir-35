@@ -1,0 +1,242 @@
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter_28pt-Bold.ttf");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("../fonts/Gilroy-Regular_0.ttf");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Rubik";
+  src: url("../fonts/Rubik-Regular.ttf");
+  font-weight: 400;
+}
+body {
+  background: linear-gradient(222.26deg, #3B1D60 1.22%, #040D3E 106.28%);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+@media (max-width: 350px) {
+  .navbar__buttons {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 1200px) {
+  .hero__parent {
+    flex-direction: column;
+  }
+}
+@media (max-width: 730px) {
+  .hero__parent > img {
+    width: 100%;
+  }
+}
+@media (max-width: 1200px) {
+  .hero__block {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+@media (max-width: 1200px) {
+  .hero__child {
+    flex-direction: column;
+  }
+}
+@media (max-width: 350px) {
+  .hero__buttons {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .brands__content {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+.brands img {
+  opacity: 0.3;
+}
+
+@media (max-width: 992px) {
+  .choice__parent {
+    flex-direction: column;
+  }
+}
+@media (max-width: 992px) {
+  .choice__parent .col-3 {
+    width: 100%;
+  }
+}
+@media (max-width: 992px) {
+  .choice__parent > div {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 992px) {
+  .chart__parent {
+    flex-direction: column;
+  }
+}
+@media (max-width: 460px) {
+  .chart__parent > img {
+    width: 100%;
+  }
+}
+@media (max-width: 992px) {
+  .chart__parent > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+@media (max-width: 1200px) {
+  .chart__parent h1 {
+    width: 100% !important;
+  }
+}
+@media (max-width: 1200px) {
+  .chart__parent p {
+    width: 100% !important;
+  }
+}
+.chart__btn {
+  color: white;
+}
+.chart__btn.active {
+  background: #F2994A !important;
+  color: white !important;
+}
+.chart__btn:hover {
+  color: #F2994A;
+}
+
+.create__img {
+  position: relative;
+  top: -100px;
+  z-index: -1;
+}
+@media (max-width: 1200px) {
+  .create__img {
+    width: 100%;
+  }
+}
+@media (max-width: 770px) {
+  .create__img {
+    top: 0;
+  }
+}
+
+@media (max-width: 992px) {
+  .help__parent {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+}
+@media (max-width: 500px) {
+  .help__parent > img {
+    width: 100%;
+  }
+}
+@media (max-width: 500px) {
+  .help__content {
+    flex-direction: column;
+  }
+}
+@media (max-width: 992px) {
+  .help p {
+    width: 100% !important;
+  }
+}
+
+.contacts__parent {
+  background: rgba(60, 62, 125, 0.1882352941);
+  padding: 50px 20px;
+  margin-top: 100px;
+  border-radius: 5px;
+}
+@media (max-width: 480px) {
+  .contacts__form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+}
+.contacts__form > input {
+  color: white;
+  background: rgba(246, 246, 246, 0.1450980392);
+  border: none;
+  width: 300px;
+  height: 60px;
+  padding-left: 20px;
+  border-radius: 5px;
+}
+.contacts__form > input:focus {
+  outline: none;
+}
+@media (max-width: 360px) {
+  .contacts__form > input {
+    width: 250px;
+  }
+}
+.contacts__form > button {
+  color: white;
+  background: #F2994A;
+  width: 120px;
+  height: 60px;
+  border-radius: 0 5px 5px 0;
+  border: none;
+  margin-left: -10px;
+  text-transform: uppercase;
+  font-family: "Rubik";
+  font-weight: 500;
+  letter-spacing: 2px;
+  position: relative;
+  top: -1px;
+  transition: all 0.3s ease;
+}
+.contacts__form > button:hover {
+  box-shadow: 0px 0px 10px #F2994A;
+}
+@media (max-width: 480px) {
+  .contacts__form > button {
+    border-radius: 5px;
+    margin-left: 0;
+  }
+}
+
+.footer__icons > i {
+  background: rgba(246, 246, 246, 0.0823529412);
+  border-radius: 50px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 500px) {
+  .footer__content {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+}/*# sourceMappingURL=style.css.map */
